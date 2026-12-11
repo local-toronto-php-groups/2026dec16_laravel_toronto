@@ -1,7 +1,7 @@
-![header_image](https://raw.githubusercontent.com/local-toronto-php-groups/2026dec17_laravel_toronto/main/Toronto-Sign-in-Winter-with-Skaters1.jpg)
+![header_image](https://raw.githubusercontent.com/local-toronto-php-groups/2026dec17_laravel_toronto/main/laravel_rust1.png)
 
-# Laravel Toronto meet-up, Dec 17/2026
-Laravel Toronto meet-up, on Dec 17, 2026 (Our AI Year in Review)
+# Laravel Toronto meet-up, Dec 16/2026
+Laravel Toronto meet-up, on Dec 16, 2026 (A Look At Laravel Rust & Go)
 
 ##
 
@@ -14,13 +14,15 @@ I am very happy to announce that our next Laravel Toronto meet-up will be at YTZ
 
 A year ago, we had our December @ YTZ. I did an absolutely bizarre presentation about FrankenPHP. It was done in conjunction with my podcast episode about FrankenPHP. FrankenPHP is not an easy subject. 
 
-This year, with this meet-up confirmed in the last week of November, from experience, there is no point in even looking for speakers at this point, to present on the Thursday before the two week holidays. And, I want to sit this one out. 
+I am excited to announce that we are having a look at Laravel Rust and Go, thanks to Nick Whitford. 
 
-This has been such a transformative year for PHP development. 2026 is the year of AI driven development. A workflow that was being invented in real-time. 
+It is absolutely impossible to find speakers on short notice in November/December. So we are fortunate that Nick to this upon himself. 
 
-Come on down to Queen/Spadina, and share with us your experiences this year with AI. What was happening for you a year ago, and what is happening today. What do you foresee for the new year?
+Beta versions of Laravel Rust and Go were announced at the beginning of December. A monumental announcement!
 
-I know that presentations are preferred. And, I know that we have enjoyed success with remote presentations. And, I know that these kinds of meet-ups do not attract many devs to come on down. On the other hand, you might want to get a sense of where your local PHP/Laravel peers are at with PHP. In person. 
+I will start off with an introductory presentation. Then, Nick will do a demo using Laravel Cloud. It will be interesting to see Laravel Cloud in action with these language versions. 
+
+Join us on Wednesday, December 16th -- note that the meet-up date has changed from the Thurs to the Wed. 
 
 
 Schedule:
