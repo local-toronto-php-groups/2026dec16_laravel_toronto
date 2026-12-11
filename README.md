@@ -12,8 +12,6 @@ Laravel Toronto meet-up, on Dec 16, 2026 (A Look At Laravel Rust & Go)
 ##
 I am very happy to announce that our next Laravel Toronto meet-up will be at YTZ International, near Spadina/Queen.
 
-A year ago, we had our December @ YTZ. I did an absolutely bizarre presentation about FrankenPHP. It was done in conjunction with my podcast episode about FrankenPHP. FrankenPHP is not an easy subject. 
-
 I am excited to announce that we are having a look at Laravel Rust and Go, thanks to Nick Whitford. 
 
 It is absolutely impossible to find speakers on short notice in November/December. So we are fortunate that Nick to this upon himself. 
