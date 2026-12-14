@@ -20,6 +20,10 @@ Beta versions of Laravel Rust and Go were announced at the beginning of December
 
 I will start off with an introductory presentation. Then, Nick will do a demo using Laravel Cloud. It will be interesting to see Laravel Cloud in action with these language versions. 
 
+UPDATE: Bring your laptops! Nick is doing a workshop. An app that with a separate GitHub repo for each language: Laravel PHP, Laravel Go, and Laravel Rust. Each deployed live to Laravel Cloud. 
+
+You will need a GitHub account to forks the repos. And, an active Laravel Cloud account -- "Starter" Plan is fine, which comes with a $5 credit for new sign-ups. Nick might have some Cloud credits for attendees.
+
 Join us on Wednesday, December 16th -- note that the meet-up date has changed from the Thurs to the Wed. 
 
 
