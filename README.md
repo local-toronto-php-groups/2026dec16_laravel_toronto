@@ -40,3 +40,11 @@ Links:
 - [Plain English Look at FrankenPHP podcast, Dec 2025](https://bobbloomprofiles.com/episode/php-serverless-profiles-ep6-plain-english-look-at-frankenphp/)
 - [Bob's presentation slides](https://github.com/local-toronto-php-groups/2026dec16_laravel_toronto/blob/main/2026dec16_laravel_toronto_presentation.pdf)
 - [(YouTube) NEW Lerd 2.0: Local Server with PHP/Rust/Go Laravel Examples](https://www.youtube.com/watch?v=B_eux-GzC8c)
+
+##
+
+![Nathan Phillips Square in December](/2026dec16_laravel_toronto1.jpg)
+(Nathan Phillips Square in December)
+
+![Eaton Center in December](/2026dec16_laravel_toronto3.jpg)
+(Eaton Center in December)
